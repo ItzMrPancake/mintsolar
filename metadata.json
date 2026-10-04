@@ -1,0 +1,6 @@
+{
+  "name": "MINT Solar | Texas Residential & Commercial Solar Solutions",
+  "description": "Premium residential and commercial solar panel installation, battery backup storage, and roofing solutions by MINT Solar. 25-30 year warranties and Owens Corning Preferred craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

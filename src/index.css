@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Custom range input styling for the solar calculator */
+input[type=range] {
+  accent-color: #10b981;
+}
+
+/* Custom smooth scroll offset */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
